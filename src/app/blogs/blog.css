@@ -261,7 +261,8 @@ html[data-blog-lang="tr"] [data-tag-lang="en"]:not([data-blog-force-lang] *) {
   text-decoration: none;
 }
 .article-audio-tools :is(button, a, select):hover { color: var(--foreground); background: var(--line); }
-.article-audio-tools select { width: 46px; padding-left: 0.2rem; font-size: 0.7rem; }
+.article-audio-tools select { width: auto; padding: 0 0.15rem 0 0.35rem; font-size: 0.7rem; font-variant-numeric: tabular-nums; }
+.article-audio-tools .article-audio-youtube { display: inline-flex; gap: 0.35rem; padding: 0 0.45rem; font-size: 0.7rem; white-space: nowrap; }
 .article-audio-tools option { background: var(--surface); color: var(--foreground); }
 .article-audio-tools svg { width: 16px; height: 16px; }
 .article-audio-tools .article-audio-skip { position: relative; }
@@ -283,6 +284,12 @@ html[data-blog-lang="tr"] [data-tag-lang="en"]:not([data-blog-force-lang] *) {
   .article-audio-wave, .article-audio-options { grid-column: 1 / -1; }
   .article-audio-wave { height: 30px; }
   .article-audio-options { margin-top: 0; }
+}
+@media (max-width: 560px) {
+  .article-audio-options { flex-wrap: wrap; justify-content: flex-end; gap: 0.2rem 0.3rem; }
+  .article-audio-time { margin-right: auto; }
+  .article-audio-tools { display: contents; }
+  .article-audio-tools .article-audio-youtube { order: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   .article-audio-play { transition: none; }
