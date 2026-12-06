@@ -10,7 +10,7 @@ const COPY = {
     label: "English audio edition",
     speed: "Playback speed",
     download: "Download audio",
-    youtube: "Watch on YouTube",
+    youtube: "Listen on YouTube",
     error: "The audio could not be loaded. Try the download link below.",
     play: "Play audio",
     pause: "Pause audio",
@@ -24,7 +24,7 @@ const COPY = {
     label: "Türkçe sesli sürüm",
     speed: "Oynatma hızı",
     download: "Sesi indir",
-    youtube: "YouTube'da izle",
+    youtube: "YouTube'da dinle",
     error: "Ses yüklenemedi. Aşağıdaki indirme bağlantısını deneyebilirsin.",
     play: "Sesi oynat",
     pause: "Sesi duraklat",
@@ -155,7 +155,7 @@ export default function ArticleAudio({ audio, lang, youtube }: {
                 <option key={speed} value={speed}>{speed}×</option>
               ))}
             </select>
-            {youtube && <a href={`https://www.youtube.com/watch?v=${youtube}`} target="_blank" rel="noopener noreferrer" aria-label={copy.youtube} title={copy.youtube}><FiYoutube aria-hidden="true" /></a>}
+            {youtube && <a href={`https://www.youtube.com/watch?v=${youtube}`} target="_blank" rel="noopener noreferrer" className="article-audio-youtube"><FiYoutube aria-hidden="true" /><span>{copy.youtube}</span></a>}
             <a href={audio.src} download aria-label={copy.download} title={copy.download}><FiDownload aria-hidden="true" /></a>
           </div>
         </div>
