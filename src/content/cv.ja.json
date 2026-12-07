@@ -330,7 +330,7 @@
     },
     {
       "title": "Exact First, Then Fast: An Event-for-Event C++ Rebuild of the Agenthon ABIDES Market",
-      "subtitle": "Agenthon Workshop @ [NeurIPS 2026](https://neurips.cc/Conferences/2026) - ポスター発表（アトランタ、2026年12月12日）",
+      "subtitle": "Agenthon Workshop @ [NeurIPS 2026](https://neurips.cc/Conferences/2026) - ポスター発表（アトランタ、2026年12月12日） - [rusen.ai/agenthon.pdf](https://rusen.ai/agenthon.pdf)",
       "period": "2026",
       "description": "Göktürk Batın Dervişoğlu, Muhammed Faruk Aytin, **Muhammed Rüşen Birben**.\n\nAgenthon ABIDES市場シミュレータをC++で再構築し、イベント順序、乱数列、参照出力を保持。6,900件のランダム化比較で完全一致を検証し、最大規模の公開ベンチマークにおいて、シミュレーションループの1,299倍の高速化を達成。",
       "tags": [
