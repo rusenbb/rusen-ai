@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "inputFingerprint": "d47b1b4b445e5c54df347d0ad40f9fb94913665bf917d4399577de7c437b21fe",
+  "inputFingerprint": "9df192e381da4f1cefb2755be3c0ae68d32aa5eb993f95204830843d7000ef47",
   "assets": [
     {
       "route": "/",
@@ -259,6 +259,22 @@
       "format": "png"
     },
     {
+      "route": "/blogs/even-the-best-case-is-negative",
+      "image": "/social/blog/posts/even-the-best-case-is-negative.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 21510,
+      "format": "png"
+    },
+    {
+      "route": "/blogs/en-iyi-senaryo-bile-negatif",
+      "image": "/social/blog/posts/en-iyi-senaryo-bile-negatif.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 20747,
+      "format": "png"
+    },
+    {
       "route": "/blogs/climbing-every-mountain",
       "image": "/social/blog/posts/climbing-every-mountain.png",
       "width": 1200,
@@ -403,6 +419,14 @@
       "format": "png"
     },
     {
+      "route": "/blogs/tag/alignment",
+      "image": "/social/blog/tags/alignment.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 14302,
+      "format": "png"
+    },
+    {
       "route": "/blogs/tag/arastirma",
       "image": "/social/blog/tags/arastirma.png",
       "width": 1200,
@@ -427,11 +451,19 @@
       "format": "png"
     },
     {
-      "route": "/blogs/tag/alignment",
-      "image": "/social/blog/tags/alignment.png",
+      "route": "/blogs/tag/acik-kaynak",
+      "image": "/social/blog/tags/acik-kaynak.png",
       "width": 1200,
       "height": 630,
-      "bytes": 14302,
+      "bytes": 16005,
+      "format": "png"
+    },
+    {
+      "route": "/blogs/tag/ai-safety",
+      "image": "/social/blog/tags/ai-safety.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 13715,
       "format": "png"
     },
     {
@@ -523,6 +555,14 @@
       "format": "png"
     },
     {
+      "route": "/blogs/tag/open-source",
+      "image": "/social/blog/tags/open-source.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 15562,
+      "format": "png"
+    },
+    {
       "route": "/blogs/tag/prompt",
       "image": "/social/blog/tags/prompt.png",
       "width": 1200,
@@ -555,11 +595,35 @@
       "format": "png"
     },
     {
+      "route": "/blogs/tag/super-zeka",
+      "image": "/social/blog/tags/super-zeka.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 14614,
+      "format": "png"
+    },
+    {
+      "route": "/blogs/tag/superintelligence",
+      "image": "/social/blog/tags/superintelligence.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 15861,
+      "format": "png"
+    },
+    {
       "route": "/blogs/tag/transformation",
       "image": "/social/blog/tags/transformation.png",
       "width": 1200,
       "height": 630,
       "bytes": 16768,
+      "format": "png"
+    },
+    {
+      "route": "/blogs/tag/yapay-zeka-guvenligi",
+      "image": "/social/blog/tags/yapay-zeka-guvenligi.png",
+      "width": 1200,
+      "height": 630,
+      "bytes": 17289,
       "format": "png"
     },
     {
