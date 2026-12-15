@@ -73,6 +73,8 @@ Demo and nerdy project pages use root routes such as `/convolution-lab` and
 
 ### Blog
 
+Blog post procedure: Drive `Projects/Side/rusen-ai/procedures/blog-post.md`.
+
 Posts are Markdown/MDX files under `src/content/blog/en/` and
 `src/content/blog/tr/`. `src/lib/blog.ts` parses frontmatter, computes reading
 time, groups translations and series, and produces tag/series collections.
