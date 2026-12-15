@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "inputFingerprint": "9df192e381da4f1cefb2755be3c0ae68d32aa5eb993f95204830843d7000ef47",
+  "inputFingerprint": "9a52949cbf5f2b750743c595e40acf5dd36a0617826c1e41a866677a8451d174",
   "assets": [
     {
       "route": "/",
@@ -263,7 +263,7 @@
       "image": "/social/blog/posts/even-the-best-case-is-negative.png",
       "width": 1200,
       "height": 630,
-      "bytes": 21510,
+      "bytes": 310633,
       "format": "png"
     },
     {
@@ -271,7 +271,7 @@
       "image": "/social/blog/posts/en-iyi-senaryo-bile-negatif.png",
       "width": 1200,
       "height": 630,
-      "bytes": 20747,
+      "bytes": 310402,
       "format": "png"
     },
     {

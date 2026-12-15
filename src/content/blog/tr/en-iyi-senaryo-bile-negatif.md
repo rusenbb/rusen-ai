@@ -11,6 +11,7 @@ tags:
 translationKey: "even-the-best-case-is-negative"
 seriesId: "understanding-ai"
 seriesOrder: 2
+cover: "weather-opening"
 ---
 
 # En İyi Senaryo Bile Negatif

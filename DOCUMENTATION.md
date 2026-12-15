@@ -73,8 +73,7 @@ Demo and nerdy project pages use root routes such as `/convolution-lab` and
 
 ### Blog
 
-To publish a post (text, translation, audio, images, share cards), follow
-[`docs/BLOG_PROCEDURE.md`](docs/BLOG_PROCEDURE.md).
+Blog post procedure: Drive `Projects/Side/rusen-ai/procedures/blog-post.md`.
 
 Posts are Markdown/MDX files under `src/content/blog/en/` and
 `src/content/blog/tr/`. `src/lib/blog.ts` parses frontmatter, computes reading
